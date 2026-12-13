@@ -9,9 +9,10 @@ export async function loadBank():Promise<Bank>{
  const get=async(name:string)=>{const r=await fetch(`${import.meta.env.BASE_URL}data/${name}.json`);if(!r.ok)throw Error(`Cannot load ${name}: ${r.status}`);return r.json()};
  const [questions,enrichment,dynamic,config]=await Promise.all(['questions-2025','question-enrichment','dynamic-answers','exam-config'].map(get));return validateBank({questions,enrichment,dynamic,config});
 }
+export function answerScope(q:Question,s:Settings){const key=q.answerKey??'';return key.startsWith('federal.')?key:`${s.region}:${key}${key.startsWith('district.')?':'+s.district:''}`}
 export function resolve(q:Question,b:Bank,s:Settings):{answers:string[];verifiedOn:string|null}{
  const key=q.answerKey;if(!key)return {answers:q.officialAnswers,verifiedOn:null};
- const scope=key.startsWith('federal.')?key:`${s.region}:${key}${key.startsWith('district.')?':'+s.district:''}`;
+ const scope=answerScope(q,s);
  if(s.overrides[scope])return s.overrides[scope];
  if(key.startsWith('federal.'))return b.dynamic.federal[key.split('.')[1]]??{answers:[],verifiedOn:null};
  const r=b.dynamic.regions[s.region];if(!r)return {answers:[],verifiedOn:null};
