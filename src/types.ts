@@ -7,3 +7,6 @@ export interface Bank {questions:Question[];enrichment:Enrichment[];dynamic:Dyna
 export interface Settings {id:'preferences';region:string;district:string;dailyGoal:number;newPerDay:number;sessionSize:number;special:boolean;shuffleQuestions:boolean;shuffleAnswers:boolean;explanations:boolean;theme:'system'|'light'|'dark';overrides:Record<string,{answers:string[];verifiedOn:string}>}
 export interface Progress {key:string;questionId:number;mode:'recall'|'choice';attempts:number;correct:number;streak?:number;dueAt:number;mastered:boolean}
 export interface Attempt {id?:number;questionId:number;mode:'recall'|'choice';correct:boolean;at:number}
+
+export interface ExamAnswer {questionId:number;question:string;answers:string[];notes:string[];correct:boolean;verifiedOn:string|null}
+export interface ExamRecord {id?:number;mode:string;startedAt:number;finishedAt:number;maxQuestions:number;passCorrect:number;passed:boolean;answers:ExamAnswer[];excluded:number}
