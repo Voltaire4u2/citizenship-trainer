@@ -1,0 +1,8 @@
+import type {Bank,Question,Settings,Progress} from '../types';
+import {resolve} from './bank';
+export type Mode='recall'|'choice';
+export function shuffle<T>(items:T[],random=Math.random):T[]{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+export function options(q:Question,b:Bank,s:Settings){const e=b.enrichment.find(x=>x.id===q.id);const answers=resolve(q,b,s).answers;const count=q.answerType==='multiple'?q.requiredAnswerCount:1;const correct=shuffle([...new Set(answers)]).slice(0,count);const wrong=[...new Set(e?.distractors??[])].filter(x=>!answers.some(a=>a.trim().toLowerCase()===x.trim().toLowerCase()));if(correct.length!==count||wrong.length<2||q.answerKey)return null;const all=[...correct,...wrong.slice(0,3)];return {correct,items:s.shuffleAnswers?shuffle(all):all.sort((a,b)=>a.localeCompare(b)),count}}
+export function pool(b:Bank,s:Settings,mode:Mode,category:string){return b.questions.filter(q=>(!s.special||q.specialConsideration)&&(!category||q.category===category)&&resolve(q,b,s).answers.length>0&&(mode==='recall'||(!q.answerKey&&(b.enrichment.find(e=>e.id===q.id)?.distractors.length??0)>=2)))}
+export function grade(selected:string[],correct:string[]){return selected.length===correct.length&&new Set(selected).size===selected.length&&selected.every(x=>correct.includes(x))}
+export function nextProgress(old:Progress|undefined,id:number,mode:Mode,correct:boolean,at:number):Progress{const streak=correct?(old?.streak??0)+1:0;return {key:`${id}:${mode}`,questionId:id,mode,attempts:(old?.attempts??0)+1,correct:(old?.correct??0)+Number(correct),streak,mastered:mode==='recall'&&streak>=3,dueAt:at+86400000*(correct?Math.min(7,2**(streak-1)):0)}}

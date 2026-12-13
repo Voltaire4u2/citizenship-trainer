@@ -5,5 +5,5 @@ export interface Dynamic {federal:Record<string,{answers:string[];verifiedOn:str
 export interface ExamConfig {version:string;voice:boolean;hints:boolean;modes:{id:string;pool:string;maxQuestions:number;passCorrect:number;failIncorrect:number;earlyStop:boolean}[]}
 export interface Bank {questions:Question[];enrichment:Enrichment[];dynamic:Dynamic;config:ExamConfig}
 export interface Settings {id:'preferences';region:string;district:string;dailyGoal:number;newPerDay:number;sessionSize:number;special:boolean;shuffleQuestions:boolean;shuffleAnswers:boolean;explanations:boolean;theme:'system'|'light'|'dark';overrides:Record<string,{answers:string[];verifiedOn:string}>}
-export interface Progress {key:string;questionId:number;mode:'recall'|'choice';attempts:number;correct:number;dueAt:number;mastered:boolean}
+export interface Progress {key:string;questionId:number;mode:'recall'|'choice';attempts:number;correct:number;streak?:number;dueAt:number;mastered:boolean}
 export interface Attempt {id?:number;questionId:number;mode:'recall'|'choice';correct:boolean;at:number}
