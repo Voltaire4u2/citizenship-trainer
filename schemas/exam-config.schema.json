@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "2025"
+    },
+    "filingDateFrom": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gradingModes": {
+      "const": [
+        "multiple_choice",
+        "self_grade"
+      ]
+    },
+    "hints": {
+      "const": false
+    },
+    "voice": {
+      "const": false
+    },
+    "modes": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pool": {
+            "enum": [
+              "all",
+              "specialConsideration"
+            ]
+          },
+          "maxQuestions": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "passCorrect": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "failIncorrect": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "earlyStop": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "pool",
+          "maxQuestions",
+          "passCorrect",
+          "failIncorrect",
+          "earlyStop"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "version",
+    "filingDateFrom",
+    "gradingModes",
+    "hints",
+    "voice",
+    "modes",
+    "source"
+  ],
+  "additionalProperties": false
+}

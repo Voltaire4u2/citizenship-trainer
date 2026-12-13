@@ -1,0 +1,1506 @@
+[
+  {
+    "id": 1,
+    "distractors": [
+      "Theocracy",
+      "Absolute monarchy",
+      "Military dictatorship"
+    ],
+    "explanation": "A republic uses representatives and constitutional rules rather than hereditary rulers.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 2,
+    "distractors": [
+      "Declaration of Independence",
+      "Federalist Papers",
+      "Articles of Confederation"
+    ],
+    "explanation": "The Constitution establishes the federal government and takes priority over conflicting laws.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 3,
+    "distractors": [
+      "Sets daily stock prices",
+      "Chooses every state governor",
+      "Establishes a national religion"
+    ],
+    "explanation": "The Constitution establishes government institutions and limits their powers.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 4,
+    "distractors": [
+      "Hereditary rule",
+      "Government by judges alone",
+      "Rule by a foreign king"
+    ],
+    "explanation": "Government authority comes from the people.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 5,
+    "distractors": [
+      "Presidential speeches",
+      "Supreme Court appointments",
+      "Executive orders alone"
+    ],
+    "explanation": "Amendments formally change the Constitution.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 6,
+    "distractors": [
+      "Corporate profits",
+      "Government officials from elections",
+      "Foreign borders"
+    ],
+    "explanation": "The Bill of Rights consists of the first ten amendments and protects individual liberties.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 7,
+    "distractors": [
+      "10",
+      "13",
+      "50"
+    ],
+    "explanation": "There are 27 ratified amendments, including the first ten known as the Bill of Rights.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 8,
+    "distractors": [
+      "It created the Supreme Court",
+      "It established the Federal Reserve",
+      "It ended the Civil War"
+    ],
+    "explanation": "The declaration announced independence and expressed principles of equality and liberty.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 9,
+    "distractors": [
+      "Federalist Papers",
+      "Mayflower Compact",
+      "Bill of Rights"
+    ],
+    "explanation": "The declaration announced the colonies’ separation from Britain in 1776.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 10,
+    "distractors": [
+      "Hereditary monarchy",
+      "Unlimited government",
+      "Divine right of kings"
+    ],
+    "explanation": "Both documents express principles of liberty and government based on the people.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 2
+  },
+  {
+    "id": 11,
+    "distractors": [
+      "Articles of Confederation",
+      "U.S. Constitution",
+      "Mayflower Compact"
+    ],
+    "explanation": "The phrase appears in the Declaration of Independence.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 12,
+    "distractors": [
+      "Feudalism",
+      "Central planning of all production",
+      "Barter-only economy"
+    ],
+    "explanation": "Capitalism relies on private ownership and market exchange.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 13,
+    "distractors": [
+      "Officials are above the law",
+      "Only voters must obey laws",
+      "Judges may ignore all laws"
+    ],
+    "explanation": "The rule of law applies to citizens and government officials alike.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 14,
+    "distractors": [
+      "Treaty of Versailles",
+      "Emancipation Proclamation",
+      "Gettysburg Address"
+    ],
+    "explanation": "Earlier documents and political ideas influenced the Constitution’s design.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 15,
+    "distractors": [
+      "To eliminate elections",
+      "To create three presidents",
+      "To give courts unlimited power"
+    ],
+    "explanation": "Separate branches limit the concentration of government power.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 16,
+    "distractors": [
+      "Legislative, military, and diplomatic",
+      "Executive, state, and local",
+      "Judicial, electoral, and municipal"
+    ],
+    "explanation": "The branches make laws, execute laws, and interpret laws.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 17,
+    "distractors": [
+      "Judicial branch",
+      "Legislative branch",
+      "State government"
+    ],
+    "explanation": "The president leads the executive branch.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 18,
+    "distractors": [
+      "Supreme Court",
+      "Federal Reserve",
+      "Department of State"
+    ],
+    "explanation": "Congress is the federal legislative body.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 19,
+    "distractors": [
+      "Senate and Supreme Court",
+      "Cabinet and House",
+      "Supreme Court and Cabinet"
+    ],
+    "explanation": "Congress has two chambers: the Senate and House of Representatives.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 20,
+    "distractors": [
+      "Appoints federal judges directly",
+      "Commands troops directly",
+      "Decides court cases"
+    ],
+    "explanation": "Congress exercises legislative powers, including passing laws and budgeting.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 21,
+    "distractors": [
+      "50",
+      "435",
+      "538"
+    ],
+    "explanation": "Each of the 50 states has two senators.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 22,
+    "distractors": [
+      "Two years",
+      "Four years",
+      "Eight years"
+    ],
+    "explanation": "Senators serve six-year terms.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 23,
+    "distractors": [],
+    "explanation": "Each state has two senators; the answer depends on residence and current officeholders.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 24,
+    "distractors": [
+      "100",
+      "50",
+      "538"
+    ],
+    "explanation": "The House has 435 voting seats allocated among the states.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 25,
+    "distractors": [
+      "Four years",
+      "Six years",
+      "Eight years"
+    ],
+    "explanation": "House members face election every two years.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 26,
+    "distractors": [
+      "To avoid elections",
+      "To serve for life",
+      "To represent foreign governments"
+    ],
+    "explanation": "Shorter terms allow representatives to respond more frequently to voters.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 27,
+    "distractors": [
+      "One",
+      "Three",
+      "Four"
+    ],
+    "explanation": "Every state has equal representation in the Senate.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 28,
+    "distractors": [
+      "To match state land area",
+      "To match state population",
+      "To reward older states"
+    ],
+    "explanation": "Equal Senate representation was part of the constitutional compromise.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 29,
+    "distractors": [],
+    "explanation": "The correct representative depends on the congressional district and current membership of the House.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 30,
+    "distractors": [],
+    "explanation": "The Speaker leads the House of Representatives; the officeholder can change.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 31,
+    "distractors": [
+      "Only the state governor",
+      "All foreign citizens",
+      "Only the president"
+    ],
+    "explanation": "Senators represent their entire state.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 32,
+    "distractors": [
+      "The Supreme Court",
+      "The president",
+      "Foreign ambassadors"
+    ],
+    "explanation": "Senators are elected by voters in their state.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 33,
+    "distractors": [
+      "The entire world",
+      "Only the state governor",
+      "All other congressional districts"
+    ],
+    "explanation": "House members represent the people of their district.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 34,
+    "distractors": [
+      "The president",
+      "State governors acting alone",
+      "Federal judges"
+    ],
+    "explanation": "Voters in each district elect their House member.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 35,
+    "distractors": [
+      "Because of land area",
+      "Because of state age",
+      "Because of number of counties"
+    ],
+    "explanation": "House representation is based on population.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 36,
+    "distractors": [
+      "Two years",
+      "Six years",
+      "Eight years"
+    ],
+    "explanation": "A presidential term lasts four years.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 37,
+    "distractors": [
+      "Because of the 10th Amendment",
+      "Because of the 25th Amendment",
+      "Because of the Declaration of Independence"
+    ],
+    "explanation": "The 22nd Amendment generally limits a person to being elected president twice.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 38,
+    "distractors": [],
+    "explanation": "The answer must identify the president serving at the time of the interview.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 39,
+    "distractors": [],
+    "explanation": "The answer must identify the vice president serving at the time of the interview.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 40,
+    "distractors": [
+      "Chief Justice",
+      "Secretary of State",
+      "Senate majority leader"
+    ],
+    "explanation": "The vice president is first in the presidential line of succession.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 41,
+    "distractors": [
+      "Ratifies amendments alone",
+      "Decides Supreme Court cases",
+      "Elects senators"
+    ],
+    "explanation": "The president exercises executive powers such as signing or vetoing bills.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 42,
+    "distractors": [
+      "Chief Justice",
+      "Speaker of the House",
+      "Secretary of the Treasury"
+    ],
+    "explanation": "The Constitution makes the president Commander in Chief.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 43,
+    "distractors": [
+      "Chief Justice",
+      "Vice president acting alone",
+      "State governors"
+    ],
+    "explanation": "The president normally signs federal bills into law; Congress can also override a veto.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 44,
+    "distractors": [
+      "Chief Justice",
+      "Secretary of State",
+      "House clerk"
+    ],
+    "explanation": "The president can veto legislation passed by Congress.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 45,
+    "distractors": [
+      "State governors",
+      "House clerk",
+      "Federal Reserve chair"
+    ],
+    "explanation": "The president nominates federal judges, generally subject to Senate confirmation.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 46,
+    "distractors": [
+      "Senate",
+      "House of Representatives",
+      "Supreme Court"
+    ],
+    "explanation": "The executive branch includes the president, Cabinet, and executive agencies.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 47,
+    "distractors": [
+      "Elects the president",
+      "Overturns court decisions",
+      "Ratifies amendments"
+    ],
+    "explanation": "Cabinet members advise the president.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 48,
+    "distractors": [
+      "Chief Justice",
+      "Speaker of the House",
+      "Senate majority leader"
+    ],
+    "explanation": "Cabinet-level officials include department heads and other designated senior officials.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 2
+  },
+  {
+    "id": 49,
+    "distractors": [
+      "It elects Supreme Court judges",
+      "It sets federal tax rates",
+      "It elects governors"
+    ],
+    "explanation": "The Electoral College determines the presidential election outcome.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 50,
+    "distractors": [
+      "Senate",
+      "Cabinet",
+      "House of Representatives"
+    ],
+    "explanation": "Federal courts form the judicial branch.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 51,
+    "distractors": [
+      "Commands the military",
+      "Writes the federal budget",
+      "Elects the president"
+    ],
+    "explanation": "Courts interpret laws and resolve legal disputes.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 52,
+    "distractors": [
+      "U.S. Senate",
+      "Federal Reserve",
+      "House of Representatives"
+    ],
+    "explanation": "The Supreme Court is the highest court in the federal judicial system.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 53,
+    "distractors": [
+      "Seven",
+      "Eleven",
+      "Thirteen"
+    ],
+    "explanation": "Federal law currently provides for nine Supreme Court seats.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 54,
+    "distractors": [
+      "Two",
+      "Three",
+      "Eight"
+    ],
+    "explanation": "With all nine justices participating, five normally form a majority.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 55,
+    "distractors": [
+      "Four years",
+      "Six years",
+      "Ten years"
+    ],
+    "explanation": "Justices hold office during good behavior and may retire or resign.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 56,
+    "distractors": [
+      "To avoid interpreting laws",
+      "To control elections",
+      "To eliminate Congress"
+    ],
+    "explanation": "Life tenure helps protect judicial independence.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 57,
+    "distractors": [],
+    "explanation": "The Chief Justice leads the Supreme Court; the current officeholder must be verified.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 58,
+    "distractors": [
+      "Issue state driver’s licenses",
+      "Approve local zoning",
+      "Operate local fire departments"
+    ],
+    "explanation": "The federal government has exclusive powers such as coining money and making treaties.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 59,
+    "distractors": [
+      "Declare war",
+      "Mint U.S. coins",
+      "Make treaties with foreign countries"
+    ],
+    "explanation": "States exercise powers such as licensing and local land-use regulation.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 60,
+    "distractors": [
+      "Creates the presidency",
+      "Abolishes the Senate",
+      "Sets presidential term limits"
+    ],
+    "explanation": "The amendment reserves undelegated powers to the states or the people, subject to constitutional limits.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 61,
+    "distractors": [],
+    "explanation": "The governor leads the state executive branch; the answer depends on residence and current officeholders.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 62,
+    "distractors": [],
+    "explanation": "Each state has a capital where its government is based; special rules apply to D.C. and territories.",
+    "difficulty": "medium",
+    "choiceMode": "dynamic",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 63,
+    "distractors": [
+      "Only landowners may vote",
+      "Voting requires a poll tax",
+      "Only men may vote"
+    ],
+    "explanation": "Four amendments protect voting rights against specified restrictions.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 64,
+    "distractors": [
+      "Tourists",
+      "Foreign diplomats",
+      "All temporary visitors"
+    ],
+    "explanation": "Citizenship is required for these federal civic roles, subject to other eligibility rules.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 65,
+    "distractors": [
+      "Right to ignore court orders",
+      "Right to counterfeit money",
+      "Right to hold any federal office regardless of citizenship"
+    ],
+    "explanation": "Constitutional protections include expression, religion, assembly, and other rights.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 3
+  },
+  {
+    "id": 66,
+    "distractors": [
+      "A foreign monarch",
+      "A political party",
+      "A private company"
+    ],
+    "explanation": "The pledge expresses loyalty to the United States and its flag.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 67,
+    "distractors": [
+      "Ignore federal laws",
+      "Serve a foreign monarch",
+      "Reject the Constitution"
+    ],
+    "explanation": "The oath includes commitments to the United States and its laws.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 2
+  },
+  {
+    "id": 68,
+    "distractors": [
+      "Buy a house",
+      "Obtain a tourist visa",
+      "Open a bank account"
+    ],
+    "explanation": "Citizenship may arise at birth, through naturalization, or through statutory citizenship provisions.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 69,
+    "distractors": [
+      "Counterfeit ballots",
+      "Bribe election officials",
+      "Destroy public records"
+    ],
+    "explanation": "Civic participation includes voting, contacting officials, and joining community groups.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 2
+  },
+  {
+    "id": 70,
+    "distractors": [
+      "Evade taxes",
+      "Forge public documents",
+      "Bribe officials"
+    ],
+    "explanation": "Americans can serve through civic duties, public employment, and military service.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 71,
+    "distractors": [
+      "To buy voting rights",
+      "To avoid all state laws",
+      "To select Supreme Court judges"
+    ],
+    "explanation": "Federal taxes fund government operations and are required by law when applicable.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 72,
+    "distractors": [
+      "To obtain automatic citizenship",
+      "To elect senators",
+      "To avoid paying taxes"
+    ],
+    "explanation": "Selective Service registration supports a fair draft if one is authorized.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 73,
+    "distractors": [
+      "To join the United Nations",
+      "To build the interstate highway system",
+      "To establish NASA"
+    ],
+    "explanation": "Colonists sought opportunities and freedoms, among other reasons.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 74,
+    "distractors": [
+      "Roman legions",
+      "Viking governments across the continent",
+      "British Parliament"
+    ],
+    "explanation": "Indigenous peoples lived in America long before European colonization.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 75,
+    "distractors": [
+      "Viking explorers",
+      "Roman senators",
+      "British monarchs"
+    ],
+    "explanation": "Africans were forcibly transported and enslaved in the Atlantic slave trade.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 76,
+    "distractors": [
+      "Civil War",
+      "War of 1812",
+      "Mexican-American War"
+    ],
+    "explanation": "The American Revolution secured independence from Britain.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 77,
+    "distractors": [
+      "The 22nd Amendment",
+      "The Great Depression",
+      "The Cold War"
+    ],
+    "explanation": "Colonists objected to British taxation and restrictions on self-government.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 78,
+    "distractors": [
+      "Abraham Lincoln",
+      "Theodore Roosevelt",
+      "James Monroe"
+    ],
+    "explanation": "Thomas Jefferson was the principal author of the declaration.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 79,
+    "distractors": [
+      "July 4, 1787",
+      "September 17, 1787",
+      "July 4, 1812"
+    ],
+    "explanation": "The Continental Congress adopted the declaration on July 4, 1776.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 80,
+    "distractors": [
+      "Battle of Gettysburg",
+      "Pearl Harbor",
+      "Battle of New Orleans"
+    ],
+    "explanation": "Events such as Bunker Hill and Yorktown shaped the struggle for independence.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 81,
+    "distractors": [
+      "California",
+      "Texas",
+      "Alaska"
+    ],
+    "explanation": "The original states were the thirteen former British colonies.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 5
+  },
+  {
+    "id": 82,
+    "distractors": [
+      "Declaration of Independence",
+      "Emancipation Proclamation",
+      "Gettysburg Address"
+    ],
+    "explanation": "The Constitution was drafted at the 1787 convention.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 83,
+    "distractors": [
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "Thomas Jefferson"
+    ],
+    "explanation": "Hamilton, Madison, and Jay wrote the essays under the name Publius.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 84,
+    "distractors": [
+      "They established the United Nations",
+      "They ended the Civil War",
+      "They created the Federal Reserve"
+    ],
+    "explanation": "The essays argued for ratification and explained the proposed Constitution.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 85,
+    "distractors": [
+      "Led the Union during the Civil War",
+      "Was the first U.S. president",
+      "Wrote the 22nd Amendment"
+    ],
+    "explanation": "Franklin contributed to science, diplomacy, and the founding of the United States.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 86,
+    "distractors": [
+      "Was president during World War II",
+      "Wrote the Emancipation Proclamation",
+      "Founded NASA"
+    ],
+    "explanation": "Washington led the Continental Army and became the first president.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 87,
+    "distractors": [
+      "Was the first president",
+      "Led the Union during the Civil War",
+      "Signed the Interstate Highway Act"
+    ],
+    "explanation": "Jefferson drafted the declaration and served as the third president.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 88,
+    "distractors": [
+      "Was the first president",
+      "Led the United States during World War II",
+      "Issued the Emancipation Proclamation"
+    ],
+    "explanation": "Madison helped shape the Constitution and served as fourth president.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 89,
+    "distractors": [
+      "Was the third president",
+      "Issued the Emancipation Proclamation",
+      "Led the civil rights movement"
+    ],
+    "explanation": "Hamilton helped establish the federal financial system and wrote Federalist essays.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 90,
+    "distractors": [
+      "Alaska",
+      "Florida",
+      "Hawaii"
+    ],
+    "explanation": "The Louisiana Purchase greatly expanded U.S. territory in 1803.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 91,
+    "distractors": [
+      "World War I",
+      "Korean War",
+      "Vietnam War"
+    ],
+    "explanation": "The United States fought several wars during the nineteenth century.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 92,
+    "distractors": [
+      "American Revolution",
+      "Korean War",
+      "Spanish-American War"
+    ],
+    "explanation": "The Civil War was fought between the Union and Confederacy.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 93,
+    "distractors": [
+      "Battle of Bunker Hill",
+      "Battle of Yorktown",
+      "Pearl Harbor"
+    ],
+    "explanation": "Events such as Fort Sumter and Gettysburg shaped the Civil War.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 94,
+    "distractors": [
+      "Was the first president",
+      "Wrote the Declaration of Independence",
+      "Led the United States during World War II"
+    ],
+    "explanation": "Lincoln led the Union during the Civil War and issued the Emancipation Proclamation.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 95,
+    "distractors": [
+      "Created the Senate",
+      "Established the Electoral College",
+      "Granted women voting rights"
+    ],
+    "explanation": "The proclamation declared enslaved people in designated rebellious areas free.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 96,
+    "distractors": [
+      "War of 1812",
+      "American Revolution",
+      "World War I"
+    ],
+    "explanation": "The Civil War led to the abolition of slavery through the 13th Amendment.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 97,
+    "distractors": [
+      "10th Amendment",
+      "19th Amendment",
+      "22nd Amendment"
+    ],
+    "explanation": "The 14th Amendment defines constitutional citizenship and protects equal protection and due process.",
+    "difficulty": "challenging",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 98,
+    "distractors": [
+      "1776",
+      "1920",
+      "1965"
+    ],
+    "explanation": "The 15th Amendment prohibited racial discrimination in voting in 1870, though barriers persisted.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 99,
+    "distractors": [
+      "George Washington",
+      "Alexander Hamilton",
+      "Dwight Eisenhower"
+    ],
+    "explanation": "Women’s rights advocates organized for legal and political equality during the nineteenth century.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 100,
+    "distractors": [
+      "War of 1812",
+      "Civil War",
+      "Mexican-American War"
+    ],
+    "explanation": "The twentieth century included both world wars and several other U.S. conflicts.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 101,
+    "distractors": [
+      "To respond to Pearl Harbor",
+      "To purchase Louisiana",
+      "To end the Korean War"
+    ],
+    "explanation": "German attacks on shipping and support for the Allies contributed to U.S. entry in 1917.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 102,
+    "distractors": [
+      "1776",
+      "1870",
+      "1951"
+    ],
+    "explanation": "The 19th Amendment prohibited denial of voting rights based on sex in 1920; other barriers persisted.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 103,
+    "distractors": [
+      "A constitutional convention",
+      "A military alliance",
+      "A period of rapid economic growth"
+    ],
+    "explanation": "The Great Depression was a severe, prolonged economic downturn.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 104,
+    "distractors": [
+      "1914",
+      "1945",
+      "1969"
+    ],
+    "explanation": "The 1929 stock market crash is commonly associated with the beginning of the Depression.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 105,
+    "distractors": [
+      "George Washington",
+      "Abraham Lincoln",
+      "John Adams"
+    ],
+    "explanation": "Franklin D. Roosevelt served from 1933 to 1945.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 106,
+    "distractors": [
+      "To buy Louisiana",
+      "To respond to the Boston Tea Party",
+      "To end the War of 1812"
+    ],
+    "explanation": "The United States entered World War II in 1941 after the attack on Pearl Harbor.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 107,
+    "distractors": [
+      "Wrote the Declaration of Independence",
+      "Was the first president",
+      "Issued the Emancipation Proclamation"
+    ],
+    "explanation": "Eisenhower was an Allied military leader and later the 34th president.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 108,
+    "distractors": [
+      "Canada",
+      "Australia",
+      "New Zealand"
+    ],
+    "explanation": "The Soviet Union was the principal U.S. rival during the Cold War.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 109,
+    "distractors": [
+      "Restoring British colonial rule",
+      "Creating the original thirteen states",
+      "Purchasing Louisiana"
+    ],
+    "explanation": "Communism and nuclear conflict were major Cold War concerns.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 110,
+    "distractors": [
+      "To purchase Alaska",
+      "To establish the original colonies",
+      "To restore British rule"
+    ],
+    "explanation": "The United States intervened in Korea as part of its policy of containing communism.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 111,
+    "distractors": [
+      "To purchase Louisiana",
+      "To establish the Constitution",
+      "To restore British rule"
+    ],
+    "explanation": "Containment of communism was a central reason for U.S. involvement in Vietnam.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 112,
+    "distractors": [
+      "Established hereditary monarchy",
+      "Created the original colonies",
+      "Abolished the Constitution"
+    ],
+    "explanation": "The movement sought equal rights and an end to racial discrimination.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 113,
+    "distractors": [
+      "Was the first president",
+      "Wrote the Federalist Papers",
+      "Led the Continental Army"
+    ],
+    "explanation": "King advocated civil rights and equality through nonviolent activism.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 114,
+    "distractors": [
+      "To purchase Alaska",
+      "To annex Canada",
+      "To restore British colonial rule"
+    ],
+    "explanation": "The coalition sought to expel Iraqi forces from Kuwait.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 115,
+    "distractors": [
+      "The Constitution was ratified",
+      "The first moon landing occurred",
+      "The Civil War ended"
+    ],
+    "explanation": "The date marks a major terrorist attack on the United States.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 116,
+    "distractors": [
+      "War of 1812",
+      "Civil War",
+      "World War I"
+    ],
+    "explanation": "The United States engaged in military conflicts in Afghanistan and Iraq after 2001.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 117,
+    "distractors": [
+      "Roman Senate",
+      "British Parliament",
+      "United Nations"
+    ],
+    "explanation": "Many distinct Indigenous nations and tribes exist in the United States.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 118,
+    "distractors": [
+      "Ancient Roman aqueduct",
+      "Egyptian pyramids",
+      "Medieval European castle"
+    ],
+    "explanation": "American innovation includes advances in transportation, manufacturing, and technology.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 119,
+    "distractors": [
+      "New York City",
+      "Philadelphia",
+      "Boston"
+    ],
+    "explanation": "Washington, D.C., is the federal capital.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 120,
+    "distractors": [
+      "San Francisco Bay",
+      "Lake Michigan",
+      "Boston Harbor"
+    ],
+    "explanation": "The statue stands on Liberty Island in New York Harbor.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 121,
+    "distractors": [
+      "For the first thirteen presidents",
+      "For thirteen amendments",
+      "For thirteen Supreme Court seats"
+    ],
+    "explanation": "The stripes represent the original thirteen colonies.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 122,
+    "distractors": [
+      "For fifty presidents",
+      "For fifty amendments",
+      "For fifty territories"
+    ],
+    "explanation": "Each star represents one state.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 123,
+    "distractors": [
+      "America the Beautiful",
+      "My Country, ’Tis of Thee",
+      "God Bless America"
+    ],
+    "explanation": "The Star-Spangled Banner is the official national anthem.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 124,
+    "distractors": [
+      "Rule by one king",
+      "Liberty through conquest",
+      "Separate forever"
+    ],
+    "explanation": "The Latin motto expresses unity among many people or states.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 125,
+    "distractors": [
+      "A holiday marking the end of World War II",
+      "A holiday honoring presidents’ birthdays",
+      "A holiday marking the Louisiana Purchase"
+    ],
+    "explanation": "Independence Day celebrates the declaration of independence from Britain.",
+    "difficulty": "easy",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 126,
+    "distractors": [
+      "Valentine’s Day",
+      "Halloween",
+      "Mother’s Day"
+    ],
+    "explanation": "Federal holidays include civic, historical, and cultural observances.",
+    "difficulty": "challenging",
+    "choiceMode": "multiple",
+    "correctOptionCount": 3
+  },
+  {
+    "id": 127,
+    "distractors": [
+      "A holiday celebrating the Constitution",
+      "A holiday honoring all presidents",
+      "A holiday celebrating the Louisiana Purchase"
+    ],
+    "explanation": "Memorial Day honors those who died in military service.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  },
+  {
+    "id": 128,
+    "distractors": [
+      "A holiday celebrating the first moon landing",
+      "A holiday marking the Louisiana Purchase",
+      "A holiday honoring Supreme Court justices"
+    ],
+    "explanation": "Veterans Day honors people who have served in the U.S. armed forces.",
+    "difficulty": "medium",
+    "choiceMode": "single",
+    "correctOptionCount": 1
+  }
+]

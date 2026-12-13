@@ -1,0 +1,624 @@
+{
+  "federal": {
+    "speaker": {
+      "answers": [
+        "Mike Johnson",
+        "Johnson",
+        "James Michael Johnson"
+      ],
+      "verifiedOn": "2026-12-13",
+      "source": "https://www.uscis.gov/citizenship/testupdates"
+    },
+    "president": {
+      "answers": [
+        "Donald J. Trump",
+        "Donald Trump",
+        "Trump"
+      ],
+      "verifiedOn": "2026-12-13",
+      "source": "https://www.uscis.gov/citizenship/testupdates"
+    },
+    "vicePresident": {
+      "answers": [
+        "JD Vance",
+        "Vance"
+      ],
+      "verifiedOn": "2026-12-13",
+      "source": "https://www.uscis.gov/citizenship/testupdates"
+    },
+    "chiefJustice": {
+      "answers": [
+        "John Roberts",
+        "John G. Roberts, Jr.",
+        "Roberts"
+      ],
+      "verifiedOn": "2026-12-13",
+      "source": "https://www.uscis.gov/citizenship/testupdates"
+    }
+  },
+  "regions": {
+    "AL": {
+      "name": "Alabama",
+      "capital": [
+        "Montgomery"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "AK": {
+      "name": "Alaska",
+      "capital": [
+        "Juneau"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "AZ": {
+      "name": "Arizona",
+      "capital": [
+        "Phoenix"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "AR": {
+      "name": "Arkansas",
+      "capital": [
+        "Little Rock"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "CA": {
+      "name": "California",
+      "capital": [
+        "Sacramento"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "CO": {
+      "name": "Colorado",
+      "capital": [
+        "Denver"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "CT": {
+      "name": "Connecticut",
+      "capital": [
+        "Hartford"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "DE": {
+      "name": "Delaware",
+      "capital": [
+        "Dover"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "FL": {
+      "name": "Florida",
+      "capital": [
+        "Tallahassee"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "GA": {
+      "name": "Georgia",
+      "capital": [
+        "Atlanta"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "HI": {
+      "name": "Hawaii",
+      "capital": [
+        "Honolulu"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "ID": {
+      "name": "Idaho",
+      "capital": [
+        "Boise"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "IL": {
+      "name": "Illinois",
+      "capital": [
+        "Springfield"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "IN": {
+      "name": "Indiana",
+      "capital": [
+        "Indianapolis"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "IA": {
+      "name": "Iowa",
+      "capital": [
+        "Des Moines"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "KS": {
+      "name": "Kansas",
+      "capital": [
+        "Topeka"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "KY": {
+      "name": "Kentucky",
+      "capital": [
+        "Frankfort"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "LA": {
+      "name": "Louisiana",
+      "capital": [
+        "Baton Rouge"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "ME": {
+      "name": "Maine",
+      "capital": [
+        "Augusta"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MD": {
+      "name": "Maryland",
+      "capital": [
+        "Annapolis"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "capital": [
+        "Boston"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MI": {
+      "name": "Michigan",
+      "capital": [
+        "Lansing"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MN": {
+      "name": "Minnesota",
+      "capital": [
+        "Saint Paul"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MS": {
+      "name": "Mississippi",
+      "capital": [
+        "Jackson"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MO": {
+      "name": "Missouri",
+      "capital": [
+        "Jefferson City"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MT": {
+      "name": "Montana",
+      "capital": [
+        "Helena"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NE": {
+      "name": "Nebraska",
+      "capital": [
+        "Lincoln"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NV": {
+      "name": "Nevada",
+      "capital": [
+        "Carson City"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "capital": [
+        "Concord"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "capital": [
+        "Trenton"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NM": {
+      "name": "New Mexico",
+      "capital": [
+        "Santa Fe"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NY": {
+      "name": "New York",
+      "capital": [
+        "Albany"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "NC": {
+      "name": "North Carolina",
+      "capital": [
+        "Raleigh"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "ND": {
+      "name": "North Dakota",
+      "capital": [
+        "Bismarck"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "OH": {
+      "name": "Ohio",
+      "capital": [
+        "Columbus"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "capital": [
+        "Oklahoma City"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "OR": {
+      "name": "Oregon",
+      "capital": [
+        "Salem"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "capital": [
+        "Harrisburg"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "capital": [
+        "Providence"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "SC": {
+      "name": "South Carolina",
+      "capital": [
+        "Columbia"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "SD": {
+      "name": "South Dakota",
+      "capital": [
+        "Pierre"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "TN": {
+      "name": "Tennessee",
+      "capital": [
+        "Nashville"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "TX": {
+      "name": "Texas",
+      "capital": [
+        "Austin"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "UT": {
+      "name": "Utah",
+      "capital": [
+        "Salt Lake City"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "VT": {
+      "name": "Vermont",
+      "capital": [
+        "Montpelier"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "VA": {
+      "name": "Virginia",
+      "capital": [
+        "Richmond"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "WA": {
+      "name": "Washington",
+      "capital": [
+        "Olympia"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "WV": {
+      "name": "West Virginia",
+      "capital": [
+        "Charleston"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "capital": [
+        "Madison"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "WY": {
+      "name": "Wyoming",
+      "capital": [
+        "Cheyenne"
+      ],
+      "senators": null,
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "capital": [
+        "D.C. is not a state and does not have a capital."
+      ],
+      "senators": [
+        "District of Columbia has no U.S. senators."
+      ],
+      "governor": [
+        "D.C. does not have a governor."
+      ],
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "AS": {
+      "name": "American Samoa",
+      "capital": [
+        "Pago Pago"
+      ],
+      "senators": [
+        "American Samoa has no U.S. senators."
+      ],
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "GU": {
+      "name": "Guam",
+      "capital": [
+        "Hagåtña"
+      ],
+      "senators": [
+        "Guam has no U.S. senators."
+      ],
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "MP": {
+      "name": "Northern Mariana Islands",
+      "capital": [
+        "Saipan"
+      ],
+      "senators": [
+        "Northern Mariana Islands has no U.S. senators."
+      ],
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "PR": {
+      "name": "Puerto Rico",
+      "capital": [
+        "San Juan"
+      ],
+      "senators": [
+        "Puerto Rico has no U.S. senators."
+      ],
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    },
+    "VI": {
+      "name": "U.S. Virgin Islands",
+      "capital": [
+        "Charlotte Amalie"
+      ],
+      "senators": [
+        "U.S. Virgin Islands has no U.S. senators."
+      ],
+      "governor": null,
+      "representatives": {},
+      "verifiedOn": null
+    }
+  },
+  "sources": {
+    "senators": "https://www.senate.gov/senators/",
+    "governor": "https://www.usa.gov/states-and-territories",
+    "representative": "https://www.house.gov/representatives/find-your-representative",
+    "testUpdates": "https://www.uscis.gov/citizenship/testupdates"
+  },
+  "unresolvedPolicy": "require verified local configuration; never grade unresolved answers; dynamic multiple choice requires reviewed distractors or self-grading",
+  "territoryRepresentativeAlternative": "Territory has no voting representatives in Congress.",
+  "capitalVerification": "Static reference values; not independently source-verified in this build."
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 128,
+  "maxItems": 128,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "distractors": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "explanation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "difficulty": {
+        "enum": [
+          "easy",
+          "medium",
+          "challenging"
+        ]
+      },
+      "choiceMode": {
+        "enum": [
+          "single",
+          "multiple",
+          "dynamic"
+        ]
+      },
+      "correctOptionCount": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "required": [
+      "id",
+      "distractors",
+      "explanation",
+      "difficulty",
+      "choiceMode",
+      "correctOptionCount"
+    ],
+    "additionalProperties": false
+  }
+}

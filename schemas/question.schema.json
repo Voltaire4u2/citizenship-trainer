@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 128,
+  "maxItems": 128,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "examVersion": {
+        "const": "2025"
+      },
+      "category": {
+        "type": "string",
+        "minLength": 1
+      },
+      "subcategory": {
+        "type": "string",
+        "minLength": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "specialConsideration": {
+        "type": "boolean"
+      },
+      "officialAnswers": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "officialNotes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "sourcePage": {
+        "type": "integer",
+        "minimum": 2,
+        "maximum": 19
+      },
+      "requiredAnswerCount": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "answerKey": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "answerType": {
+        "enum": [
+          "dynamic",
+          "multiple",
+          "complete_set",
+          "single_or_alternative"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "examVersion",
+      "category",
+      "subcategory",
+      "question",
+      "specialConsideration",
+      "officialAnswers",
+      "officialNotes",
+      "sourcePage",
+      "requiredAnswerCount",
+      "answerKey",
+      "answerType"
+    ],
+    "additionalProperties": false
+  }
+}

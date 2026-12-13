@@ -1,0 +1,37 @@
+{
+  "version": "2025",
+  "filingDateFrom": "2025-10-20",
+  "gradingModes": [
+    "multiple_choice",
+    "self_grade"
+  ],
+  "hints": false,
+  "voice": false,
+  "modes": [
+    {
+      "id": "standard",
+      "pool": "all",
+      "maxQuestions": 20,
+      "passCorrect": 12,
+      "failIncorrect": 9,
+      "earlyStop": true
+    },
+    {
+      "id": "full",
+      "pool": "all",
+      "maxQuestions": 20,
+      "passCorrect": 12,
+      "failIncorrect": 9,
+      "earlyStop": false
+    },
+    {
+      "id": "65_20",
+      "pool": "specialConsideration",
+      "maxQuestions": 10,
+      "passCorrect": 6,
+      "failIncorrect": 5,
+      "earlyStop": true
+    }
+  ],
+  "source": "https://www.uscis.gov/policymanual/HTML/PolicyManual-Volume12-PartE-Chapter2.html"
+}

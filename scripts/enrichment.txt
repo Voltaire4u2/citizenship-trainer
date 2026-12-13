@@ -1,0 +1,128 @@
+1|Theocracy;Absolute monarchy;Military dictatorship|A republic uses representatives and constitutional rules rather than hereditary rulers.
+2|Declaration of Independence;Federalist Papers;Articles of Confederation|The Constitution establishes the federal government and takes priority over conflicting laws.
+3|Sets daily stock prices;Chooses every state governor;Establishes a national religion|The Constitution establishes government institutions and limits their powers.
+4|Hereditary rule;Government by judges alone;Rule by a foreign king|Government authority comes from the people.
+5|Presidential speeches;Supreme Court appointments;Executive orders alone|Amendments formally change the Constitution.
+6|Corporate profits;Government officials from elections;Foreign borders|The Bill of Rights consists of the first ten amendments and protects individual liberties.
+7|10;13;50|There are 27 ratified amendments, including the first ten known as the Bill of Rights.
+8|It created the Supreme Court;It established the Federal Reserve;It ended the Civil War|The declaration announced independence and expressed principles of equality and liberty.
+9|Federalist Papers;Mayflower Compact;Bill of Rights|The declaration announced the colonies’ separation from Britain in 1776.
+10|Hereditary monarchy;Unlimited government;Divine right of kings|Both documents express principles of liberty and government based on the people.
+11|Articles of Confederation;U.S. Constitution;Mayflower Compact|The phrase appears in the Declaration of Independence.
+12|Feudalism;Central planning of all production;Barter-only economy|Capitalism relies on private ownership and market exchange.
+13|Officials are above the law;Only voters must obey laws;Judges may ignore all laws|The rule of law applies to citizens and government officials alike.
+14|Treaty of Versailles;Emancipation Proclamation;Gettysburg Address|Earlier documents and political ideas influenced the Constitution’s design.
+15|To eliminate elections;To create three presidents;To give courts unlimited power|Separate branches limit the concentration of government power.
+16|Legislative, military, and diplomatic;Executive, state, and local;Judicial, electoral, and municipal|The branches make laws, execute laws, and interpret laws.
+17|Judicial branch;Legislative branch;State government|The president leads the executive branch.
+18|Supreme Court;Federal Reserve;Department of State|Congress is the federal legislative body.
+19|Senate and Supreme Court;Cabinet and House;Supreme Court and Cabinet|Congress has two chambers: the Senate and House of Representatives.
+20|Appoints federal judges directly;Commands troops directly;Decides court cases|Congress exercises legislative powers, including passing laws and budgeting.
+21|50;435;538|Each of the 50 states has two senators.
+22|Two years;Four years;Eight years|Senators serve six-year terms.
+23||Each state has two senators; the answer depends on residence and current officeholders.
+24|100;50;538|The House has 435 voting seats allocated among the states.
+25|Four years;Six years;Eight years|House members face election every two years.
+26|To avoid elections;To serve for life;To represent foreign governments|Shorter terms allow representatives to respond more frequently to voters.
+27|One;Three;Four|Every state has equal representation in the Senate.
+28|To match state land area;To match state population;To reward older states|Equal Senate representation was part of the constitutional compromise.
+29||The correct representative depends on the congressional district and current membership of the House.
+30||The Speaker leads the House of Representatives; the officeholder can change.
+31|Only the state governor;All foreign citizens;Only the president|Senators represent their entire state.
+32|The Supreme Court;The president;Foreign ambassadors|Senators are elected by voters in their state.
+33|The entire world;Only the state governor;All other congressional districts|House members represent the people of their district.
+34|The president;State governors acting alone;Federal judges|Voters in each district elect their House member.
+35|Because of land area;Because of state age;Because of number of counties|House representation is based on population.
+36|Two years;Six years;Eight years|A presidential term lasts four years.
+37|Because of the 10th Amendment;Because of the 25th Amendment;Because of the Declaration of Independence|The 22nd Amendment generally limits a person to being elected president twice.
+38||The answer must identify the president serving at the time of the interview.
+39||The answer must identify the vice president serving at the time of the interview.
+40|Chief Justice;Secretary of State;Senate majority leader|The vice president is first in the presidential line of succession.
+41|Ratifies amendments alone;Decides Supreme Court cases;Elects senators|The president exercises executive powers such as signing or vetoing bills.
+42|Chief Justice;Speaker of the House;Secretary of the Treasury|The Constitution makes the president Commander in Chief.
+43|Chief Justice;Vice president acting alone;State governors|The president normally signs federal bills into law; Congress can also override a veto.
+44|Chief Justice;Secretary of State;House clerk|The president can veto legislation passed by Congress.
+45|State governors;House clerk;Federal Reserve chair|The president nominates federal judges, generally subject to Senate confirmation.
+46|Senate;House of Representatives;Supreme Court|The executive branch includes the president, Cabinet, and executive agencies.
+47|Elects the president;Overturns court decisions;Ratifies amendments|Cabinet members advise the president.
+48|Chief Justice;Speaker of the House;Senate majority leader|Cabinet-level officials include department heads and other designated senior officials.
+49|It elects Supreme Court judges;It sets federal tax rates;It elects governors|The Electoral College determines the presidential election outcome.
+50|Senate;Cabinet;House of Representatives|Federal courts form the judicial branch.
+51|Commands the military;Writes the federal budget;Elects the president|Courts interpret laws and resolve legal disputes.
+52|U.S. Senate;Federal Reserve;House of Representatives|The Supreme Court is the highest court in the federal judicial system.
+53|Seven;Eleven;Thirteen|Federal law currently provides for nine Supreme Court seats.
+54|Two;Three;Eight|With all nine justices participating, five normally form a majority.
+55|Four years;Six years;Ten years|Justices hold office during good behavior and may retire or resign.
+56|To avoid interpreting laws;To control elections;To eliminate Congress|Life tenure helps protect judicial independence.
+57||The Chief Justice leads the Supreme Court; the current officeholder must be verified.
+58|Issue state driver’s licenses;Approve local zoning;Operate local fire departments|The federal government has exclusive powers such as coining money and making treaties.
+59|Declare war;Mint U.S. coins;Make treaties with foreign countries|States exercise powers such as licensing and local land-use regulation.
+60|Creates the presidency;Abolishes the Senate;Sets presidential term limits|The amendment reserves undelegated powers to the states or the people, subject to constitutional limits.
+61||The governor leads the state executive branch; the answer depends on residence and current officeholders.
+62||Each state has a capital where its government is based; special rules apply to D.C. and territories.
+63|Only landowners may vote;Voting requires a poll tax;Only men may vote|Four amendments protect voting rights against specified restrictions.
+64|Tourists;Foreign diplomats;All temporary visitors|Citizenship is required for these federal civic roles, subject to other eligibility rules.
+65|Right to ignore court orders;Right to counterfeit money;Right to hold any federal office regardless of citizenship|Constitutional protections include expression, religion, assembly, and other rights.
+66|A foreign monarch;A political party;A private company|The pledge expresses loyalty to the United States and its flag.
+67|Ignore federal laws;Serve a foreign monarch;Reject the Constitution|The oath includes commitments to the United States and its laws.
+68|Buy a house;Obtain a tourist visa;Open a bank account|Citizenship may arise at birth, through naturalization, or through statutory citizenship provisions.
+69|Counterfeit ballots;Bribe election officials;Destroy public records|Civic participation includes voting, contacting officials, and joining community groups.
+70|Evade taxes;Forge public documents;Bribe officials|Americans can serve through civic duties, public employment, and military service.
+71|To buy voting rights;To avoid all state laws;To select Supreme Court judges|Federal taxes fund government operations and are required by law when applicable.
+72|To obtain automatic citizenship;To elect senators;To avoid paying taxes|Selective Service registration supports a fair draft if one is authorized.
+73|To join the United Nations;To build the interstate highway system;To establish NASA|Colonists sought opportunities and freedoms, among other reasons.
+74|Roman legions;Viking governments across the continent;British Parliament|Indigenous peoples lived in America long before European colonization.
+75|Viking explorers;Roman senators;British monarchs|Africans were forcibly transported and enslaved in the Atlantic slave trade.
+76|Civil War;War of 1812;Mexican-American War|The American Revolution secured independence from Britain.
+77|The 22nd Amendment;The Great Depression;The Cold War|Colonists objected to British taxation and restrictions on self-government.
+78|Abraham Lincoln;Theodore Roosevelt;James Monroe|Thomas Jefferson was the principal author of the declaration.
+79|July 4, 1787;September 17, 1787;July 4, 1812|The Continental Congress adopted the declaration on July 4, 1776.
+80|Battle of Gettysburg;Pearl Harbor;Battle of New Orleans|Events such as Bunker Hill and Yorktown shaped the struggle for independence.
+81|California;Texas;Alaska|The original states were the thirteen former British colonies.
+82|Declaration of Independence;Emancipation Proclamation;Gettysburg Address|The Constitution was drafted at the 1787 convention.
+83|Abraham Lincoln;Benjamin Franklin;Thomas Jefferson|Hamilton, Madison, and Jay wrote the essays under the name Publius.
+84|They established the United Nations;They ended the Civil War;They created the Federal Reserve|The essays argued for ratification and explained the proposed Constitution.
+85|Led the Union during the Civil War;Was the first U.S. president;Wrote the 22nd Amendment|Franklin contributed to science, diplomacy, and the founding of the United States.
+86|Was president during World War II;Wrote the Emancipation Proclamation;Founded NASA|Washington led the Continental Army and became the first president.
+87|Was the first president;Led the Union during the Civil War;Signed the Interstate Highway Act|Jefferson drafted the declaration and served as the third president.
+88|Was the first president;Led the United States during World War II;Issued the Emancipation Proclamation|Madison helped shape the Constitution and served as fourth president.
+89|Was the third president;Issued the Emancipation Proclamation;Led the civil rights movement|Hamilton helped establish the federal financial system and wrote Federalist essays.
+90|Alaska;Florida;Hawaii|The Louisiana Purchase greatly expanded U.S. territory in 1803.
+91|World War I;Korean War;Vietnam War|The United States fought several wars during the nineteenth century.
+92|American Revolution;Korean War;Spanish-American War|The Civil War was fought between the Union and Confederacy.
+93|Battle of Bunker Hill;Battle of Yorktown;Pearl Harbor|Events such as Fort Sumter and Gettysburg shaped the Civil War.
+94|Was the first president;Wrote the Declaration of Independence;Led the United States during World War II|Lincoln led the Union during the Civil War and issued the Emancipation Proclamation.
+95|Created the Senate;Established the Electoral College;Granted women voting rights|The proclamation declared enslaved people in designated rebellious areas free.
+96|War of 1812;American Revolution;World War I|The Civil War led to the abolition of slavery through the 13th Amendment.
+97|10th Amendment;19th Amendment;22nd Amendment|The 14th Amendment defines constitutional citizenship and protects equal protection and due process.
+98|1776;1920;1965|The 15th Amendment prohibited racial discrimination in voting in 1870, though barriers persisted.
+99|George Washington;Alexander Hamilton;Dwight Eisenhower|Women’s rights advocates organized for legal and political equality during the nineteenth century.
+100|War of 1812;Civil War;Mexican-American War|The twentieth century included both world wars and several other U.S. conflicts.
+101|To respond to Pearl Harbor;To purchase Louisiana;To end the Korean War|German attacks on shipping and support for the Allies contributed to U.S. entry in 1917.
+102|1776;1870;1951|The 19th Amendment prohibited denial of voting rights based on sex in 1920; other barriers persisted.
+103|A constitutional convention;A military alliance;A period of rapid economic growth|The Great Depression was a severe, prolonged economic downturn.
+104|1914;1945;1969|The 1929 stock market crash is commonly associated with the beginning of the Depression.
+105|George Washington;Abraham Lincoln;John Adams|Franklin D. Roosevelt served from 1933 to 1945.
+106|To buy Louisiana;To respond to the Boston Tea Party;To end the War of 1812|The United States entered World War II in 1941 after the attack on Pearl Harbor.
+107|Wrote the Declaration of Independence;Was the first president;Issued the Emancipation Proclamation|Eisenhower was an Allied military leader and later the 34th president.
+108|Canada;Australia;New Zealand|The Soviet Union was the principal U.S. rival during the Cold War.
+109|Restoring British colonial rule;Creating the original thirteen states;Purchasing Louisiana|Communism and nuclear conflict were major Cold War concerns.
+110|To purchase Alaska;To establish the original colonies;To restore British rule|The United States intervened in Korea as part of its policy of containing communism.
+111|To purchase Louisiana;To establish the Constitution;To restore British rule|Containment of communism was a central reason for U.S. involvement in Vietnam.
+112|Established hereditary monarchy;Created the original colonies;Abolished the Constitution|The movement sought equal rights and an end to racial discrimination.
+113|Was the first president;Wrote the Federalist Papers;Led the Continental Army|King advocated civil rights and equality through nonviolent activism.
+114|To purchase Alaska;To annex Canada;To restore British colonial rule|The coalition sought to expel Iraqi forces from Kuwait.
+115|The Constitution was ratified;The first moon landing occurred;The Civil War ended|The date marks a major terrorist attack on the United States.
+116|War of 1812;Civil War;World War I|The United States engaged in military conflicts in Afghanistan and Iraq after 2001.
+117|Roman Senate;British Parliament;United Nations|Many distinct Indigenous nations and tribes exist in the United States.
+118|Ancient Roman aqueduct;Egyptian pyramids;Medieval European castle|American innovation includes advances in transportation, manufacturing, and technology.
+119|New York City;Philadelphia;Boston|Washington, D.C., is the federal capital.
+120|San Francisco Bay;Lake Michigan;Boston Harbor|The statue stands on Liberty Island in New York Harbor.
+121|For the first thirteen presidents;For thirteen amendments;For thirteen Supreme Court seats|The stripes represent the original thirteen colonies.
+122|For fifty presidents;For fifty amendments;For fifty territories|Each star represents one state.
+123|America the Beautiful;My Country, ’Tis of Thee;God Bless America|The Star-Spangled Banner is the official national anthem.
+124|Rule by one king;Liberty through conquest;Separate forever|The Latin motto expresses unity among many people or states.
+125|A holiday marking the end of World War II;A holiday honoring presidents’ birthdays;A holiday marking the Louisiana Purchase|Independence Day celebrates the declaration of independence from Britain.
+126|Valentine’s Day;Halloween;Mother’s Day|Federal holidays include civic, historical, and cultural observances.
+127|A holiday celebrating the Constitution;A holiday honoring all presidents;A holiday celebrating the Louisiana Purchase|Memorial Day honors those who died in military service.
+128|A holiday celebrating the first moon landing;A holiday marking the Louisiana Purchase;A holiday honoring Supreme Court justices|Veterans Day honors people who have served in the U.S. armed forces.
